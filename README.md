@@ -66,6 +66,9 @@ Performed business-driven analysis using SQL:
 ---
 
 ### 3️⃣ Dashboard (Power BI)
+## 🖼️ Dashboard Preview
+<img width="1415" height="791" alt="image" src="https://github.com/user-attachments/assets/22c51c22-fbcd-4138-98db-561f0d8d3107" />
+
 Developed an interactive dashboard to visualize:
 - Sales trends  
 - Customer segments  
