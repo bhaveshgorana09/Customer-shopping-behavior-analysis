@@ -95,3 +95,13 @@ Developed an interactive dashboard to visualize:
 - Encourage subscription-based benefits  
 
 ---
+
+## 👨‍💻 Author
+
+**Bhavesh Gorana**  
+🎓 B.Tech Data Science (3rd Year)  
+📊 Aspiring Data Analyst  
+
+🔗 LinkedIn: https://www.linkedin.com/in/bhavesh-gorana-80544a291/
+💻 GitHub: https://github.com/bhaveshgorana09  
+
